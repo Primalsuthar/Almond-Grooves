@@ -1,0 +1,343 @@
+body {
+  background-color: #f8eaea;
+}
+
+.top_bar{
+    height: 70px;
+    width: 100%;
+    background-color: #fefaf6;
+    display: flex;
+
+}
+
+.top_bar img{
+    padding-top: 5px;
+   height: 60px;
+}
+
+.top_bar p {
+    padding-top: 10px;
+  color: rgb(88, 84, 84);
+}
+
+.FEATURE:hover {
+  color: rgb(255, 55, 55); 
+cursor: pointer;
+}
+.HOME:hover {
+  color: rgb(255, 55, 55);
+  cursor: pointer; 
+}
+
+.CONTACT:hover {
+  color: rgb(255, 55, 55); 
+  cursor: pointer;
+}
+.MENU:hover {
+  color: rgb(255, 55, 55); 
+  cursor: pointer;
+}
+.CHEF:hover {
+  color: rgb(255, 55, 55); 
+  cursor: pointer;
+}
+.ABOUT:hover {
+  color: rgb(255, 55, 55);
+  cursor: pointer; 
+}
+.left_img {
+  position: relative;
+  display: inline-block;
+  width: 300px; 
+  height: auto;
+
+}
+
+.background-image {
+  width: 100%;
+  display: block;
+border-bottom-left-radius: 9px;
+border-bottom-right-radius: 9px;
+}
+
+.clickable-image {
+  position: absolute;
+  top: 30%;     
+  right: 40%;   
+  width: 60px;   
+  cursor: pointer;
+
+}
+
+.left_img h6{
+  position: absolute;
+  top: 50%;              
+  left: 50%;           
+  transform: translate(-50%, -50%); 
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px black; 
+
+}
+.second_photos{
+    display: flex;
+   
+}
+
+.slider-wrapper {
+  width: 100%;
+  overflow: hidden;
+
+}
+
+.right_photos {
+  display: flex;
+  animation: slide 10s linear infinite;
+  width: max-content;
+ 
+}
+
+.right_photos img {
+  width: 200px;
+  height: auto;
+  margin-right: 10px;
+  flex-shrink: 0;
+   border-radius: 4px;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-20%);
+  }
+}
+
+.third_right{
+  margin-top:100px ;
+  margin-left: 40px;
+}
+.third_portion{
+  display: flex;
+  margin-top: 40px;
+}
+.para_third {
+  width: 50%;
+  padding-left: 60px;
+}
+.third_photo{
+  display: flex;
+  gap: 20px;
+}
+
+.click_img_third {
+  position: absolute;
+  top: 80%;     
+right: 26%;  
+  width: 130px;   
+  cursor: pointer;
+
+}
+.bg-img {
+  width: 100%;
+  display: block;
+}
+
+.forth_portion {
+  margin-top: 60px;
+  margin-left: 40px;
+}
+.menu_scroll{
+  display: flex;
+  gap: 20px;
+}
+.overlay {
+   position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7); 
+  color: white;
+  display: flex;
+  align-items: center;
+ justify-content: left;
+  opacity: 0;
+  transition: 0,8s ease; }
+
+.card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transition: 0.4s ease;
+}
+
+.card {
+  position: relative;
+  width: 220px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu_scroll:hower {
+  animation-play-state: paused;
+}
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.card:hover img {
+  opacity: 1;
+}
+
+
+.menu_scroll{
+  display: flex;
+  animation: slide 8s linear infinite;
+  width: max-content;
+margin-top: 40px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.background-overlay {
+  background-image: url('https://restaurantpropertysellers.com/wp-content/uploads/2024/02/Licence-and-Food-Registration-in-UK.jpeg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  height: 100vh;
+  margin-top: 20px;
+}
+
+.background-overlay::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* 0.5 opacity overlay */
+  z-index: 0;
+}
+
+
+.contact-info {
+  z-index: 1;
+   position: relative;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 100px;
+  margin-left: 100px;
+}
+
+.info-box {
+  background-color: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  text-align: center;
+  gap: 60px;
+}
+
+.info-box h3 {
+  margin-bottom: 10px;
+}
+
+.form-box {
+  z-index: 1;
+   position: relative;
+  background-color: white;
+  width: 500px;
+  height: 600px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-right: 60px;
+  margin-top: 40px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+}
+.form_manage{
+  display: flex;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #555;
+}
+
+.container{
+  display: flex;
+  gap: 50px;
+  margin-top: 110;
+  margin-left: 40px;
+}
+
+.week_food{
+  cursor: pointer;
+}
+
+.week_food1:hover{
+counter-increment: inherit;
+color: rgb(255, 55, 55);
+ cursor: pointer;
+}
+
+.week_food2:hover{
+counter-increment: inherit;
+color:  rgb(255, 55, 55);
+ cursor: pointer;
+}
+
+.week_food3:hover{
+counter-increment: inherit;
+color: rgb(255, 55, 55);
+ cursor: pointer;
+}
+
+.last{
+  width: 100%;
+  height: 200px;
+  background-color: #333;
+}
+
+.footer{
+  margin-top: 50px;
+  background-color: rgb(247, 151, 144);
+  display: flex;
+   overflow: hidden;
+
+}
